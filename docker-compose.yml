@@ -1,0 +1,7 @@
+services:
+  web:
+    image: cornellappdev/discord-bot:${BOT_IMAGE_TAG}
+    env_file: .env
+    volumes:
+      - ./ca-certificate.crt:/usr/app/ca-certificate.crt:ro
+    restart: on-failure
