@@ -1,5 +1,5 @@
 services:
-  web:
+  discord-bot:
     image: cornellappdev/discord-bot:${BOT_IMAGE_TAG}
     env_file: .env
     volumes:
